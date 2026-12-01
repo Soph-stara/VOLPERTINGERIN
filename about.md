@@ -1,13 +1,9 @@
-# CHIMERA Name
+# The VOLPERTINGERIN
 
-This text appears in the overlay opened by the `ABOUT` label. Click `X` to close and return to the 3D view.
+The name of the Volpertingerin is derived from the Wolpertinger, a Bavarian folkloric hybrid animal said to live in the Alpine forests of Bavaria, and sometimes in Baden-Württemberg as well. The Wolpertinger also has regional equivalents, including the Oibadrischl (Lower Bavaria), the Rammeschucksn (Upper Palatinate) and the Raurackl (Lower Austria, Salzburg). The Volpertingerin is the female version of the Wolpertinger, adapted to contemporary urban life at the edges of society. She does not care how you pronounce her name, as long as you do not misgender her by simply calling her "Wolpertinger". Much like her male counterpart, she never introduces herself to anyone and is more of a phantom. No one is sure whether she really exists or only lives in the stories and folklore people tell each other. She is inherently female, and all of the animals she is made of are female too: a female duck, a female stone marten, a female European squirrel and a female hare.
 
-Placeholder text for layout testing: Chimera research unfolds across fragmented memories, synthetic anatomies, and speculative rituals that merge archival traces with generated futures. This project explores hybrid embodiment through digital sculpture, moving between mythological residue and machine perception. Each form behaves like a temporary host: unstable, layered, and responsive to context. The narrative remains intentionally open, inviting interpretation through ambiguity and transformation.
+The Volpertingerin comes from the Bavarian forests, but urbanization and the loss of natural refuges for animals forced her to adapt to a life at the edges of urban society. Nobody knows where the Wolpertinger actually comes from, or where and when he first appeared. The same is true of the Volpertingerin. Rumor has it that she has been around just as long as he has, even though her existence has only recently been suspected. Like the Wolpertinger, she preys on small animals and also eats herbs and roots. In the moonlight, safe in the darkness, the Volpertingerin scurries through the quiet alleys in search of her favorite treat: the hidden metal strands slumbering deep within the wiring of cars. Yet what she craves most of all are the slender pins of e-scooters.
 
+The Volpertingerin is very shy. However, unlike the Wolpertinger, she cannot be hunted. The methods used to hunt the Wolpertinger vary significantly from region to region. One well-known rule of the hunt states that a Wolpertinger can only be spotted by a young, attractive woman, provided that, at twilight during a full moon, she entrusts herself to the company of a proper, strapping fellow who knows the right spots along the edges of remote forests. The Volpertingerin does not care about such rituals. How she can be spotted is still a mystery, and it will remain one.
 
-
-PS: You can use Markdown formatting, for example:
-
-- Bullet lists
-- **Bold text**
-- *Italic text*
+The Volpertingerin is small, about the size of a hare or even just a marten, with duck wings to match. She can be made of many different animals found in the forests of Bavaria, and evolution decides which combinations are best suited to a hidden, secret life in the city. No one knows whether she makes a sound at all, or what it would be. Some suspect it sounds similar to a marten's. Most of the time, she simply scurries away. People say that attics are her favorite habitats, and that she leaves her hideaway at night, flying down on her wings to scavenge for food.
